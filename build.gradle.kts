@@ -31,7 +31,7 @@ dependencies {
     shadow(libs.kbus)
     shadow(libs.kommand)
     shadow(libs.klassgraph)
-    shadow(libs.snowbird.find())
+    shadow(libs.kontext.find())
     shadow(libs.cascade.find())
     shadow(libs.parallax.find())
     shadow(libs.updater.find())
